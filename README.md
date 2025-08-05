@@ -25,7 +25,8 @@ yarn add quill-stt
 ```javascript
 // Import Quill and the module
 import Quill from 'quill';
-import 'quill-stt';
+import SpeechToText from 'quill-stt';
+Quill.register('modules/speechToText', SpeechToText.default || SpeechToText);
 
 // Initialize Quill with the module
 const quill = new Quill('#editor', {
